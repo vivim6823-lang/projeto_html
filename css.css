@@ -1,0 +1,576 @@
+
+/* ==========================================
+   GAMEVERSE - CONFIGURACOES GERAIS
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+    line-height: 1.7;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #080810;
+}
+
+/* ==========================================
+   FUNDOS DE CADA PAGINA
+========================================== */
+
+
+body.home {
+    background-image:
+        linear-gradient(
+            rgba(5, 5, 20, 0.40),
+            rgba(5, 5, 20, 0.78)
+        ),
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+/* UNDERTALE */
+
+body.undertale {
+    background-image:
+        linear-gradient(
+            rgba(10, 0, 5, 0.45),
+            rgba(10, 0, 5, 0.82)
+        ),
+        url("img/0_1KkfB3HSonw11L-x.png");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* STARDEW VALLEY */
+
+body.stardew {
+    background-image:
+        linear-gradient(
+            rgba(5, 20, 8, 0.40),
+            rgba(5, 15, 8, 0.82)
+        ),
+        url("img/stardew-valley-gameplay-screenshots-16-update_811c.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* DELTARUNE */
+
+body.deltarune {
+    background-image:
+        linear-gradient(
+            rgba(0, 8, 20, 0.40),
+            rgba(5, 5, 20, 0.85)
+        ),
+        url("img/t93hs07tgf8f1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ==========================================
+   CABECALHO
+========================================== */
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(8px);
+
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+header h1 {
+    font-size: 45px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #e0dbea;
+}
+
+/* TITULOS PERSONALIZADOS */
+
+body.home header h1 {
+    color: #c7a3ff;
+    text-shadow: 0 0 20px #8755d5;
+}
+
+body.undertale header h1 {
+    color: #ff5252;
+    text-shadow: 0 0 20px rgba(255,0,0,0.6);
+}
+
+body.stardew header h1 {
+    color: #b5f28a;
+    text-shadow: 0 0 20px rgba(100,220,80,0.5);
+}
+
+body.deltarune header h1 {
+    color: #83baff;
+    text-shadow: 0 0 20px rgba(50,120,255,0.7);
+}
+
+/* ==========================================
+   MENU DE NAVEGACAO
+========================================== */
+
+nav {
+    margin-top: 22px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+
+    padding: 10px 18px;
+    margin: 5px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 25px;
+
+    background: rgba(255,255,255,0.08);
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.22);
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   HOME - APRESENTACAO
+========================================== */
+
+body.home main {
+    min-height: 65vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.home-hero {
+    width: 100%;
+    text-align: center;
+    padding: 55px 25px;
+
+    background: rgba(5,5,15,0.35);
+    backdrop-filter: blur(5px);
+
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.home-hero h2 {
+    font-size: 42px;
+    color: #83baff;
+    text-shadow: 0 0 20px #345dba;
+    margin-bottom: 20px;
+}
+
+.home-hero p {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: white;
+    font-size: 17px;
+}
+
+/* BOTAO DA HOME */
+
+.botao-home {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    color: white;
+    background: #345dba;
+
+    border-radius: 25px;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.botao-home:hover {
+    background: #619bff;
+    transform: translateY(-4px);
+}
+
+/* ==========================================
+   CONTEUDO DAS PAGINAS
+========================================== */
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+p {
+    margin: 12px 0;
+}
+
+/* ==========================================
+   APRESENTACAO DOS JOGOS
+========================================== */
+
+.hero-jogo {
+    text-align: center;
+    padding: 35px 0;
+    margin-bottom: 35px;
+}
+
+.capa-jogo {
+    display: block;
+
+    width: 100%;
+    max-height: 500px;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+    margin: 0 auto 30px;
+
+    border: 2px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.55);
+}
+
+.hero-jogo h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.hero-jogo p {
+    font-size: 17px;
+    color: #eeeeee;
+}
+
+/* TITULOS DE CADA JOGO */
+
+body.undertale .hero-jogo h2 {
+    color: #ff5555;
+}
+
+body.stardew .hero-jogo h2 {
+    color: #b5ed8c;
+}
+
+body.deltarune .hero-jogo h2 {
+    color: #83baff;
+}
+
+/* ==========================================
+   CONTEUDO DOS JOGOS
+========================================== */
+
+.conteudo-jogo {
+    padding: 25px;
+
+    background: rgba(0,0,0,0.45);
+    backdrop-filter: blur(8px);
+
+    border-radius: 18px;
+}
+
+/* BORDAS PERSONALIZADAS */
+
+body.undertale .conteudo-jogo {
+    border: 1px solid rgba(255,60,60,0.4);
+}
+
+body.stardew .conteudo-jogo {
+    border: 1px solid rgba(140,220,100,0.4);
+}
+
+body.deltarune .conteudo-jogo {
+    border: 1px solid rgba(80,140,255,0.4);
+}
+
+/* ==========================================
+   CARDS E RECOMENDACOES
+========================================== */
+
+article {
+    padding: 25px;
+    margin: 22px 0;
+
+    background: rgba(10,10,20,0.78);
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 16px;
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+}
+
+article:hover {
+    transform: translateY(-5px);
+}
+
+article p {
+    color: #e5e5e5;
+}
+
+/* CORES DOS CARDS */
+
+body.undertale article {
+    border-left: 4px solid #ff4545;
+}
+
+body.stardew article {
+    border-left: 4px solid #91d96c;
+}
+
+body.deltarune article {
+    border-left: 4px solid #619bff;
+}
+
+body.home article {
+    border-left: 4px solid #a77aff;
+}
+
+/* ==========================================
+   CATEGORIAS
+========================================== */
+
+span {
+    display: inline-block;
+
+    padding: 5px 13px;
+    margin: 8px 0;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.12);
+    color: white;
+
+    font-size: 13px;
+}
+
+/* ==========================================
+   LINKS E BOTOES
+========================================== */
+
+article a {
+    display: inline-block;
+
+    margin-top: 15px;
+    padding: 11px 20px;
+
+    color: white;
+    text-decoration: none;
+
+    background: #7650bc;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+body.undertale article a {
+    background: #a83242;
+}
+
+body.stardew article a {
+    background: #477b3b;
+}
+
+body.deltarune article a {
+    background: #345dba;
+}
+
+article a:hover {
+    filter: brightness(1.3);
+    transform: scale(1.04);
+}
+
+/* ==========================================
+   IMAGENS DOS JOGOS
+========================================== */
+
+.capa-jogo {
+    transition: 0.4s;
+}
+
+.capa-jogo:hover {
+    transform: scale(1.01);
+}
+
+/* ==========================================
+   ASIDE - DICAS
+========================================== */
+
+aside {
+    padding: 25px;
+    margin: 35px 0;
+
+    background: rgba(10,10,20,0.80);
+    backdrop-filter: blur(8px);
+
+    border-left: 5px solid #a77aff;
+    border-radius: 12px;
+}
+
+body.undertale aside {
+    border-color: #ff4545;
+}
+
+body.stardew aside {
+    border-color: #91d96c;
+}
+
+body.deltarune aside {
+    border-color: #619bff;
+}
+
+/* ==========================================
+   RODAPE
+========================================== */
+
+footer {
+    text-align: center;
+
+    padding: 35px 20px;
+    margin-top: 50px;
+
+    background: rgba(0,0,0,0.85);
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+footer p {
+    color: #cccccc;
+}
+
+footer a {
+    display: inline-block;
+
+    color: #c7a3ff;
+    text-decoration: none;
+
+    margin-top: 12px;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   SEPARADORES
+========================================== */
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin: 25px 0;
+}
+
+/* ==========================================
+   RESPONSIVIDADE - CELULARES
+========================================== */
+
+@media (max-width: 800px) {
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    .capa-jogo {
+        max-height: 350px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav a {
+        display: block;
+        max-width: 250px;
+        margin: 10px auto;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    article {
+        padding: 18px;
+    }
+
+    .home-hero {
+        padding: 35px 18px;
+    }
+
+    .home-hero h2 {
+        font-size: 29px;
+    }
+
+    .hero-jogo h2 {
+        font-size: 25px;
+    }
+
+    .capa-jogo {
+        max-height: 260px;
+    }
+
+    .conteudo-jogo {
+        padding: 15px;
+    }
+
+}
